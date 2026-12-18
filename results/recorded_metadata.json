@@ -1,0 +1,11 @@
+{
+  "sample_size": 100,
+  "database_count": 18,
+  "logged_failure_status_counts": {
+    "429": 43
+  },
+  "initial_latency_mean_seconds": 2.2400972989001158,
+  "questions_with_checks_calls": 4,
+  "questions_with_random_calls": 55,
+  "source": "Archived Milestone 4 paired predictions; only outcome fields are retained here."
+}

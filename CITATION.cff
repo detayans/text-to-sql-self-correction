@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite this work and the Spider dataset."
+title: "Execution-Guided Self-Correction for Cross-Domain Text-to-SQL: Implementation and Empirical Evaluation"
+type: software
+authors:
+  - family-names: Tayaye
+    given-names: Junior
+version: "1.0.0"
+keywords:
+  - text-to-sql
+  - large-language-models
+  - execution-feedback
+  - spider
+  - sqlite
+  - reproducibility

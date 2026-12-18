@@ -1,0 +1,29 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*credentials*.json
+*service-account*.json
+# Python and notebooks
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+# Downloaded benchmark and local execution artifacts
+data/*
+!data/README.md
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+runs/
+predictions.csv
+predictions.jsonl
+sample.json
+api_failures.jsonl
+# IDE and OS
+.vscode/
+.DS_Store
+Thumbs.db
